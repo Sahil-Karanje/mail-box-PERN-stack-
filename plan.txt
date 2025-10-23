@@ -1,0 +1,24 @@
+check if receivers mail exist or not -
+
+functionalities:
+Compose Mail
+Inbox
+Starred
+Sent
+Drafts
+Scheduled
+
+
+Navbar:
+Logo
+Search bar 
+Profile 
+
+Body:
+A refresh button we will call API again
+
+Inside mail:
+
+star button 
+3 dots (hamburger like): delete reply forWard
+reply - forward button - at end also
